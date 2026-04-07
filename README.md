@@ -1,7 +1,7 @@
 # T-Stick_Granulator
 T-Stick SuperCollider patch for granulation
 
-REQUIREMENTS
+##REQUIREMENTS
 Hardware
 •	T-Stick Sopranino, 5th Generation
 •	Laptop
