@@ -2,7 +2,8 @@
 
 ## REQUIREMENTS
 ### Hardware
-•	T-Stick Sopranino, 5th Generation
+
+- T-Stick Sopranino, 5th Generation
 •	Laptop
 •	Router (optional but recommended for a dedicated network)
 
@@ -13,5 +14,8 @@ Software
 Files
 •	TStick-Granulator-Gen5.scd: Main SuperCollider patch.
 •	Audio files: Ensure the file CymbalDrumsBass.wav is in a folder named audio. If not, modify the value of the global variable ~audio in the patch to the correct path.
+
+
+
 
 
