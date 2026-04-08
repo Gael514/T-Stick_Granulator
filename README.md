@@ -4,8 +4,8 @@
 ### Hardware
 
 - T-Stick Sopranino, 5th Generation
-•	Laptop
-•	Router (optional but recommended for a dedicated network)
+- Laptop
+- Router (optional but recommended for a dedicated network)
 
 Software
 •	Supercollider 3.13.0 or higher: https://supercollider.github.io/
